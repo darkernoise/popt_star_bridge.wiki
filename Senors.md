@@ -8,8 +8,8 @@ I2C/TWI :
 Serial: 
 * Serial sensors, such as the Plantower PMS7003 High-Precision Laser Dust Sensor can connect direct to a Raspberry PI over the serial connectors.  More serial sensors will be added in the future
 Analog and Arduino:  The PopT Analog to I2C Arduino sketch can be used to convert analog sensors to the I2C bus for connection to the Raspberry PI/PopT Star Sensor Bridge.  For example, connect up:
-DHT22/AM2303 Temperature and Humidity sensor
-MQ-2 Smoke, Gas, and Butane sensor
-MQ-4 Gas Sensor
-MQ-7 Carbon Monoxide sensor
-Sharp GP2Y1010AU0F Dust Sensor
+  * DHT22/AM2303 Temperature and Humidity sensor
+  * MQ-2 Smoke, Gas, and Butane sensor
+  * MQ-4 Gas Sensor
+  * MQ-7 Carbon Monoxide sensor
+  * Sharp GP2Y1010AU0F Dust Sensor
