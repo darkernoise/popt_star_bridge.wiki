@@ -8,7 +8,7 @@ Note: Use a good quality and fast (class 10/X or higher) SD card!  Recommendatio
 
 After writing the image, insert the micro SD card into the PI Zero W and connect it to a monitor, keyboard, and then power. Boot to the Raspberry PI Zero W.
 
-# Basic Setup of the Raspberry PI W:
+# Basic Setup of the Raspberry PI Zero W:
 
     sudo raspi-config
 
@@ -55,7 +55,10 @@ ping something from the command line to ensure that your wireless is properly co
 
 Run the raspi-config again and this time choose the "Update" option to update the Raspberry PI Zero Wireless to the latest firmware.  Then, run the package update and package upgrade commands to update any other install packages.
 
+Install package dependencies:
 
+    sudo apt-get install build-essential libc6-dev libncurses5-dev libncursesw5-dev libreadline6-dev
+    sudo apt-get install libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev openssl
 
 
 
