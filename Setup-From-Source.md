@@ -6,5 +6,17 @@ Extract and write this image file to the SD Card using your tool of choice.  I p
 
 Note: Use a good quality and fast (class 10/X or higher) SD card!  Recommendation is Sandisk, Samsung, or other approved SD cards. 
 
-After writing the image, insert the micro SD card into the PI Zero W and connect it to a monitor, keyboard, and then power.
+After writing the image, insert the micro SD card into the PI Zero W and connect it to a monitor, keyboard, and then power. Boot to the Raspberry PI Zero W.
+
+Basic Setup of the Raspberry PI W:
+
+    sudo raspi-config
+
+* run sudo raspi-config and setup:
+  * password
+  * hostname
+  * Localisation Options:
+    * Locale (choose yours and remove the default)
+    * 
+
 
