@@ -30,7 +30,18 @@ Basic Setup of the Raspberry PI W:
     sudo iwlist wlan0 scan | less
 
   * Find available wifi networks
+
     sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
-  * Edit the wpa_supplicant file to add your networking info
+
+  * Edit the wpa_supplicant file to add your networking info and add to the bottom:
+
+    network={
+      ssid="Your network SSID"
+      psk="your network psk"
+    }
+
+
+  * <ctrl>+o to save
+  * <ctrl>+x to exit
 
 
