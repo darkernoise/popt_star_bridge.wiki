@@ -49,6 +49,18 @@ sudo reboot
 
 ping something from the command line to ensure that your wireless is properly connected.
 
+    sudo raspi-config
+    sudo apt-get update
+    sudo apt-get ugprade
+
+Run the raspi-config again and this time choose the "Update" option to update the Raspberry PI Zero Wireless to the latest firmware.  Then, run the package update and package upgrade commands to update any other install packages.
+
+
+
+
+
+
+
 
 
 
