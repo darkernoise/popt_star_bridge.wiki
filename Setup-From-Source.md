@@ -58,7 +58,8 @@ Run the raspi-config again and this time choose the "Update" option to update th
 Install package dependencies:
 
     sudo apt-get install build-essential libc6-dev libncurses5-dev libncursesw5-dev libreadline6-dev
-    sudo apt-get install libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev openssl
+    sudo apt-get install libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev 
+    sudo apt-get install libexpat1-dev liblzma-dev zlib1g-dev openssl
 
 
 
