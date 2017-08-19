@@ -9,7 +9,6 @@ Note: Use a good quality and fast (class 10/X or higher) SD card!  Recommendatio
 After writing the image, insert the micro SD card into the PI Zero W and connect it to a monitor, keyboard, and then power. Boot to the Raspberry PI Zero W.
 
 Basic Setup of the Raspberry PI W:
-
     sudo raspi-config
 
 * run sudo raspi-config and setup:
@@ -17,6 +16,18 @@ Basic Setup of the Raspberry PI W:
   * hostname
   * Localisation Options:
     * Locale (choose yours and remove the default)
-    * 
+    * TimeZone
+    * Keyboard Layout
+    * Wi-fi Country
+  * Interface Options
+    * ssh = yes
+    * I2C = yes
+    * Serial = yes (login over serial = no, serial port hardware enabled = yes)
+
+* Setup Wifi to connect to your wireless network
+    sudo iwlist wlan0 scan | less
+  * Find available wifi networks
+    sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+  * Edit the wpa_supplicant file to add your networking info
 
 
