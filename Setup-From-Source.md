@@ -2,5 +2,9 @@ Here is a breakdown on how to setup a PopT Star Sensor bridge on a Raspberry PI 
 
 First, start with the [Rasbian Lite Image File from raspberrypi.org:](https://www.raspberrypi.org/downloads/raspbian/)  
 
-Write this image file to the SD Card using your tool of choice.  I personally use the "USB Image Writer" program available with Linux Mint.
+Extract and write this image file to the SD Card using your tool of choice.  I personally use the "USB Image Writer" program available with Linux Mint.
+
+Note: Use a good quality and fast (class 10/X or higher) SD card!  Recommendation is Sandisk, Samsung, or other approved SD cards. 
+
+After writing the image, insert the micro SD card into the PI Zero W and connect it to a monitor, keyboard, and then power.
 
