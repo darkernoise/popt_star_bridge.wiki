@@ -62,12 +62,14 @@ Install package dependencies:
     sudo apt-get install libexpat1-dev liblzma-dev zlib1g-dev openssl
     sudo apt-get install python3.5 i2c-tools 
     sudo apt-get install python3-pip
+    sudo apt-get install python3-flask python3-flask-restful python3-flaskext.wtf
     
 Install packages needed with pip:
 
     sudo pip3 install -U pip
     sudo pip3 install -U setuptools
     sudo pip3 install -U smbus2
+    
     
 
 
