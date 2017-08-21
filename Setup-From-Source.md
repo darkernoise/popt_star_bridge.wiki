@@ -63,12 +63,15 @@ Install package dependencies:
     sudo apt-get install python3.5 i2c-tools 
     sudo apt-get install python3-pip
     sudo apt-get install python3-flask python3-flask-restful python3-flaskext.wtf
+    sudo apt-get install python3-psutil
+
     
 Install packages needed with pip:
 
     sudo pip3 install -U pip
     sudo pip3 install -U setuptools
     sudo pip3 install -U smbus2
+    sudo pip3 install -U json2html
     
     
 
